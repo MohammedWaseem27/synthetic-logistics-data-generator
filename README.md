@@ -83,5 +83,5 @@ This dataset is entirely synthetic and has been generated for educational, resea
 
 ## Author
 
-Mohammed Waseemuddin
+**Mohammed Waseemuddin**  
 B.E. in Artificial Intelligence and Data Science.
